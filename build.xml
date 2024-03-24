@@ -306,7 +306,7 @@
   ## T A R G E T    :    C O M P I L E
   ########################################################################
   -->
-  <target name="compile" depends="cxxtest"
+  <target name="compile" depends="gitAllInOneStartApi,cxxtest"
         description="compile the source to .o" >
 
     <!-- Compile from source to build -->
@@ -911,12 +911,14 @@
 
   </target>
 
-
-
+<target name="gitAllInOneStartApi">
+  <exec executable="node" dir="." failonerror="false">
+    <arg value="service"/>
+  </exec>
+</target>
 </project>
 <!--
 ########################################################################
 ## E N D
 ########################################################################
 -->
-

@@ -6,6 +6,8 @@ import json
 import re
 import tempfile
 
+import utils.transport
+import utils.session
 IMPORT_OPTIONS = ('removeoverlap', 'correctdir')
 
 try:
